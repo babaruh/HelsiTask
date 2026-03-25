@@ -1,0 +1,15 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: helsi-task-mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: helsi
+      MONGO_INITDB_ROOT_PASSWORD: bFC87hVa2yfAhd5HtkQK8ERKycu0mKxD
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:

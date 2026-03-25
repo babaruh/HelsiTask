@@ -1,0 +1,14 @@
+# Set the default behavior for text files
+* text=auto
+
+# Treat specific files as text, even if they contain non-text characters
+*.cs   text
+*.json text
+*.js   text
+
+# Set line-ending preferences for specific files (use LF for all platforms)
+*.csproj eol=crlf
+*.sln    eol=crlf
+*.cs     eol=lf
+*.json   eol=lf
+*.js     eol=lf

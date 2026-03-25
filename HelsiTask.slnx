@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
+    <File Path="docker-compose.yml" />
+  </Folder>
+  <Project Path="HelsiTask.Api/HelsiTask.Api.csproj" />
+  <Project Path="HelsiTask.Core/HelsiTask.Core.csproj" />
+  <Project Path="HelsiTask.Tests/HelsiTask.Tests.csproj" />
+</Solution>
